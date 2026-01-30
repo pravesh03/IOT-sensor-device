@@ -87,7 +87,7 @@ Use header `Content-Type: application/json` for POST.
 
 ---
 
-## Bonus: MQTT subscriber
+## MQTT subscriber
 
 Subscribes to `iot/sensor/<deviceId>/temperature` and inserts messages into the same MongoDB collection.
 
